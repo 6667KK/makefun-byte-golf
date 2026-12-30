@@ -1,0 +1,1 @@
+Byte Golf entry: main.py swaps ASCII letter case via stdin/stdout in two lines.
